@@ -10,7 +10,7 @@ export const siteConfig = {
     github: "https://github.com/rram3n",
   },
   aboutMe:
-    "M.S. Mechanical Engineering student at UCLA, researching humanoid robots and robotic hands at RoMeLa. My work sits where mechanical design, electronics and control meet: I design parallel-linkage mechanisms in SolidWorks, take PCBs from schematic to bench test in Altium, write embedded firmware for ESP32 and STM32, and tune controllers on real hardware. I like projects that go all the way from CAD and circuit board to a working robot.",
+    "I'm a master's student in Mechanical Engineering at UCLA, focusing on design, robotics and manufacturing. Before that, I studied Mechatronics Engineering at the University of Manchester, which is where I learned to work across the electrical, mechanical and control sides of a system. I'm currently a researcher at RoMeLa (Robotics and Mechanisms Laboratory), working on humanoid robots and robotic hands.",
   skills: [
     "SolidWorks",
     "FEA",
@@ -21,7 +21,6 @@ export const siteConfig = {
     "Python",
     "ROS2",
     "MuJoCo",
-    "Dynamixel",
     "Control Systems",
   ],
   experience: [
