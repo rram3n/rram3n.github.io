@@ -1,17 +1,16 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Ryman Wong",
+  title: "Graduate Researcher",
+  description: "Portfolio website of Ryman Wong",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "ryman.wong.eng@gmail.com",
+    linkedin: "https://www.linkedin.com/in/ryman-to-wong/",
+    github: "https://github.com/rram3n",
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "M.S. Mechanical Engineering student at UCLA working in RoMeLa on humanoid robots and robotic hands. I design mechanisms, PCBs and control software, and I'm looking for summer 2027 robotics internships.",
+  skills: ["SolidWorks", "FEA", "Altium", "ESP32", "C/C++", "MATLAB", "Python", "Dynamixel", "Control Systems"],
   projects: [
     {
       name: "AI Dev Roundup Newsletter",
