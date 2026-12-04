@@ -9,82 +9,105 @@ export const siteConfig = {
     github: "https://github.com/rram3n",
   },
   aboutMe:
-    "M.S. Mechanical Engineering student at UCLA working in RoMeLa on humanoid robots and robotic hands. I design mechanisms, PCBs and control software, and I'm looking for summer 2027 robotics internships.",
-  skills: ["SolidWorks", "FEA", "Altium", "ESP32", "C/C++", "MATLAB", "Python", "Dynamixel", "Control Systems"],
-  projects: [
-    {
-      name: "AI Dev Roundup Newsletter",
-      description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
-    },
-    {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
-      description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
-    },
-    {
-      name: "ExtensionKit",
-      description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
-    },
+    "M.S. Mechanical Engineering student at UCLA, researching humanoid robots and robotic hands at RoMeLa. My work sits where mechanical design, electronics and control meet: I design parallel-linkage mechanisms in SolidWorks, take PCBs from schematic to bench test in Altium, write embedded firmware for ESP32 and STM32, and tune controllers on real hardware. I like projects that go all the way from CAD and circuit board to a working robot.",
+  skills: [
+    "SolidWorks",
+    "FEA",
+    "Altium Designer",
+    "ESP32",
+    "Embedded C/C++",
+    "MATLAB",
+    "Python",
+    "ROS2",
+    "MuJoCo",
+    "Dynamixel",
+    "Control Systems",
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "RoMeLa (Robotics & Mechanisms Laboratory), UCLA",
+      title: "Graduate Student Researcher",
+      dateRange: "Sep 2025 - Present",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "Designed a 2RSS-1U parallel-linkage ankle and foot plate for a mid-scale humanoid robot in SolidWorks",
+        "Redesigned ARTEMIS & COSMO's emergency stop PCB and mount for a new robot mid-scale humanoid, from schematic through Altium layout, fabrication and bench testing",
+        "Developed a 4-layer 4x4 Hall-effect tactile sensor PCB and ESP32 firmware for fingertip force sensing on a robotic hand",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "University of Manchester, Dept. of Electrical & Electronic Engineering",
+      title: "Research Intern",
+      dateRange: "Summer 2024",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
+        "Developed a ROS2 radiation source-seeking mobile robot",
+        "Used SLAM for mapping and navigation in Gazebo simulation",
       ],
     },
     {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
+      company: "ASTRI (Hong Kong Applied Science and Technology Research Institute)",
+      title: "Electronics Design Intern",
+      dateRange: "Summer 2023",
       bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "Designed mixed-signal PCBs with the IC design team",
+        "Performed hands-on wafer probing and testing",
       ],
+    },
+  ],
+  projects: [
+    {
+      name: "Tactile Fingertip Sensor for a Robotic Hand",
+      description:
+        "4-layer PCB with a 4x4 array of Allegro A31301 3D Hall-effect sensors that track a magnet embedded in a soft elastomer to sense fingertip contact. Designed in Altium, fabricated with SMT assembly at JLCPCB, and read over I2C by ESP32 firmware (PlatformIO) with an OLED menu. Next step is converting field data into force estimates for real-time grasp control.",
+      link: "https://github.com/rram3n/A31301_Tactile_Sensor",
+      skills: ["Altium Designer", "ESP32", "C++", "I2C", "PlatformIO"],
+    },
+    {
+      name: "Humanoid Robot Ankle Mechanism",
+      description:
+        "2RSS-1U parallel-linkage ankle for a mid-scale humanoid, using ball-joint rod ends, with a foot plate that interfaces to the tibia. Resolved DOF issues, geometric collision constraints and mate configuration in the full SolidWorks assembly.",
+      link: "",
+      skills: ["SolidWorks", "Mechanism Design", "Kinematics"],
+    },
+    {
+      name: "SCARA Halftone Drawing Robot",
+      description:
+        "2R SCARA arm with Dynamixel MX-28 motors that draws halftone images using task-space PID and Jacobian-transpose torque mapping. Switched from continuous paths to settle-and-stamp, compensated arm droop in software and controlled pen force through motor load feedback. Reached 0.476 mm mean placement error over 422 dots and cut draw time from 24 to 15 minutes.",
+      link: "https://github.com/rram3n/MAE263C_Final",
+      skills: ["MATLAB", "Control Systems", "Dynamixel", "Image Processing"],
+    },
+    {
+      name: "Monocular 6D Pose Estimation for Robotic Grasping",
+      description:
+        "Final-year undergrad project benchmarking CASAPose against YOLOv5-6D for single-camera 6D object pose estimation, integrated into a position-based visual servoing (PBVS) grasping pipeline.",
+      link: "https://github.com/rram3n/uom_yr3_project_pose_estimate",
+      skills: ["Python", "Computer Vision", "Deep Learning", "Visual Servoing"],
+    },
+    {
+      name: "Resonant Piston MEMS Micromirror",
+      description:
+        "Flexure design for a piston micromirror: FACT-based topology selection, stiffness matrix modeling, MATLAB parametric optimization of blade geometry and SolidWorks FEA modal verification.",
+      link: "",
+      skills: ["MATLAB", "SolidWorks FEA", "Compliant Mechanisms"],
     },
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "University of California, Los Angeles (UCLA)",
+      degree: "M.S. Mechanical Engineering (Thesis Track)",
+      dateRange: "2025 - Present",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "Research in humanoid robots and robotic hands at RoMeLa",
+        "Coursework: robot dynamics and control, bionic systems, biological oscillations",
       ],
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
+      school: "The University of Manchester",
+      degree: "BEng Mechatronic Engineering",
+      dateRange: "2022 - 2025",
       achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
+        "Final-year project: monocular 6D pose estimation for robotic grasping",
+        "Elected Student Representative, Dept. of Electrical & Electronic Engineering",
+        "PASS Leader mentoring first-year students",
       ],
     },
   ],
