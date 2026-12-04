@@ -1,8 +1,9 @@
 export const siteConfig = {
   name: "Ryman Wong",
-  title: "Graduate Researcher",
+  title: "Graduate Student Researcher @ RoMeLa",
   description: "Portfolio website of Ryman Wong",
   accentColor: "#1d4ed8",
+  resume: "/resume.pdf",
   social: {
     email: "ryman.wong.eng@gmail.com",
     linkedin: "https://www.linkedin.com/in/ryman-to-wong/",
@@ -96,6 +97,7 @@ export const siteConfig = {
       degree: "M.S. Mechanical Engineering (Thesis Track)",
       dateRange: "2025 - Present",
       achievements: [
+        "GPA: 3.79/4.00",
         "Research in humanoid robots and robotic hands at RoMeLa",
         "Coursework: robot dynamics and control, bionic systems, biological oscillations",
       ],
@@ -105,8 +107,10 @@ export const siteConfig = {
       degree: "BEng Mechatronic Engineering",
       dateRange: "2022 - 2025",
       achievements: [
+        "GPA: First Class Honours (3.99/4.00)",
+        "Awarded the 2nd best overall performance in the year group of rhte 2022/23 Academic Year",
         "Final-year project: monocular 6D pose estimation for robotic grasping",
-        "Elected Student Representative, Dept. of Electrical & Electronic Engineering",
+        "Elected Student Representative, Dept. of Electrical & Electronic Engineering for all 3 years",
         "PASS Leader mentoring first-year students",
       ],
     },
