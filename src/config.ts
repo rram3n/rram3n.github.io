@@ -70,7 +70,7 @@ export const siteConfig = {
     {
       name: "Humanoid Robot Ankle Mechanism",
       category: "romela",
-      featured: true,
+      featured: false,
       description:
         "2RSS-1U parallel-linkage ankle for a mid-scale humanoid, using ball-joint rod ends, with a foot plate that interfaces to the tibia. Resolved DOF issues, geometric collision constraints and mate configuration in the full SolidWorks assembly.",
       link: "",
@@ -88,7 +88,7 @@ export const siteConfig = {
     {
       name: "Underwater Soft Robotic Manipulator Under Gust Disturbances",
       category: "coursework",
-      featured: true,
+      featured: false,
       description:
         "Planar discrete elastic rod model of a silicone/TPU soft arm mounted on a submarine, solved with implicit Euler and Newton-Raphson. A PID controller on the base keeps the tip on target under resistive-force and quadratic drag plus Gaussian gust disturbances. Studied gust direction and amplitude (0 to 10 m/s); steady-state tip error stayed within 0.016 m.",
       link: "https://github.com/rram3n/MAE-263F-Mechanics-of-Flexible-Structures-Soft-Robots",
@@ -104,9 +104,18 @@ export const siteConfig = {
       skills: ["Python", "Computer Vision", "Deep Learning", "Visual Servoing"],
     },
     {
+      name: "Flipper Locomotor Gait Control",
+      category: "coursework",
+      featured: false,
+      description:
+        "Gait design and control for a planar swimmer with one head link and nine tail links. Found the shape-rate optimal gait through frequency-domain optimization, then designed a nonlinear output regulator with an embedded oscillator that holds two stable limit cycles for the power-optimal and shape-optimal gaits. Added sensory feedback from the tail to the oscillator so the swimmer switches gaits after striking the walls of a narrow passage.",
+      link: "https://github.com/rram3n/MAE279-Coursework",
+      skills: ["MATLAB", "Nonlinear Control", "Output Regulation", "LQR", "Bio-inspired Locomotion"],
+    },
+    {
       name: "Resonant Piston MEMS Micromirror",
       category: "coursework",
-      featured: true,
+      featured: false,
       description:
         "Flexure design for a piston micromirror: FACT-based topology selection, stiffness matrix modeling, MATLAB parametric optimization of blade geometry and SolidWorks FEA modal verification.",
       link: "",
