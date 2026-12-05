@@ -27,7 +27,7 @@ export const siteConfig = {
     {
       company: "RoMeLa (Robotics & Mechanisms Laboratory), UCLA",
       title: "Graduate Student Researcher",
-      dateRange: "Sep 2025 - Present",
+      dateRange: "Nov 2025 - Present",
       bullets: [
         "Designed a 2RSS-1U parallel-linkage ankle and foot plate for a mid-scale humanoid robot in SolidWorks",
         "Redesigned ARTEMIS & COSMO's emergency stop PCB and mount for a new robot mid-scale humanoid, from schematic through Altium layout, fabrication and bench testing",
