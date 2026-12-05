@@ -1,0 +1,21 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Projects from "../../components/Projects.astro";
+import { siteConfig } from "../../config";
+
+export function getStaticPaths() {
+  return siteConfig.projectCategories.map((category) => ({
+    params: { category: category.slug },
+    props: { category },
+  }));
+}
+
+const { category } = Astro.props;
+const projects = siteConfig.projects.filter((p) => p.category === category.slug);
+---
+
+<Layout title={`${category.title} - ${siteConfig.name}`}>
+  <div class="pt-12">
+    <Projects title={category.title} projects={projects} id={category.slug} />
+  </div>
+</Layout>

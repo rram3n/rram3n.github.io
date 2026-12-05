@@ -53,9 +53,15 @@ export const siteConfig = {
       ],
     },
   ],
+  projectCategories: [
+    { slug: "romela", label: "RoMeLa", title: "RoMeLa Projects" },
+    { slug: "coursework", label: "Coursework", title: "Coursework Projects" },
+  ],
   projects: [
     {
       name: "Tactile Fingertip Sensor for a Robotic Hand",
+      category: "romela",
+      featured: true,
       description:
         "4-layer PCB with a 4x4 array of Allegro A31301 3D Hall-effect sensors that track a magnet embedded in a soft elastomer to sense fingertip contact. Designed in Altium, fabricated with SMT assembly at JLCPCB, and read over I2C by ESP32 firmware (PlatformIO) with an OLED menu. Next step is converting field data into force estimates for real-time grasp control.",
       link: "https://github.com/rram3n/A31301_Tactile_Sensor",
@@ -63,6 +69,8 @@ export const siteConfig = {
     },
     {
       name: "Humanoid Robot Ankle Mechanism",
+      category: "romela",
+      featured: true,
       description:
         "2RSS-1U parallel-linkage ankle for a mid-scale humanoid, using ball-joint rod ends, with a foot plate that interfaces to the tibia. Resolved DOF issues, geometric collision constraints and mate configuration in the full SolidWorks assembly.",
       link: "",
@@ -70,6 +78,8 @@ export const siteConfig = {
     },
     {
       name: "SCARA Halftone Drawing Robot",
+      category: "coursework",
+      featured: true,
       description:
         "2R SCARA arm with Dynamixel MX-28 motors that draws halftone images using task-space PID and Jacobian-transpose torque mapping. Switched from continuous paths to settle-and-stamp, compensated arm droop in software and controlled pen force through motor load feedback. Reached 0.476 mm mean placement error over 422 dots and cut draw time from 24 to 15 minutes.",
       link: "https://github.com/rram3n/MAE263C_Final",
@@ -77,6 +87,8 @@ export const siteConfig = {
     },
     {
       name: "Monocular 6D Pose Estimation for Robotic Grasping",
+      category: "coursework",
+      featured: true,
       description:
         "Final-year undergrad project benchmarking CASAPose against YOLOv5-6D for single-camera 6D object pose estimation, integrated into a position-based visual servoing (PBVS) grasping pipeline.",
       link: "https://github.com/rram3n/uom_yr3_project_pose_estimate",
@@ -84,6 +96,8 @@ export const siteConfig = {
     },
     {
       name: "Resonant Piston MEMS Micromirror",
+      category: "coursework",
+      featured: true,
       description:
         "Flexure design for a piston micromirror: FACT-based topology selection, stiffness matrix modeling, MATLAB parametric optimization of blade geometry and SolidWorks FEA modal verification.",
       link: "",

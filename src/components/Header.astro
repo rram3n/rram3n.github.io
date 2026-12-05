@@ -14,7 +14,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
     <ul class="flex items-center gap-8 justify-center">
       <li>
         <a
-          href="#about"
+          href="/#about"
           class="text-gray-700 hover:text-black transition-colors font-medium"
         >
           About
@@ -24,7 +24,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
         hasExperience && (
           <li>
             <a
-              href="#experience"
+              href="/#experience"
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
               Experience
@@ -34,13 +34,35 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
       }
       {
         hasProjects && (
-          <li>
+          <li class="relative group">
             <a
-              href="#projects"
-              class="text-gray-700 hover:text-black transition-colors font-medium"
+              href="/#projects"
+              class="inline-flex items-center gap-1 text-gray-700 hover:text-black transition-colors font-medium"
             >
               Projects
+              <svg
+                class="w-4 h-4 transition-transform duration-200 group-hover:rotate-180"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 9l6 6 6-6" />
+              </svg>
             </a>
+            <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all duration-200">
+              <ul class="min-w-[160px] py-2 bg-white rounded-lg border border-gray-200 shadow-lg">
+                {siteConfig.projectCategories.map((category) => (
+                  <li>
+                    <a
+                      href={`/projects/${category.slug}`}
+                      class="block px-4 py-2 text-gray-700 hover:text-black hover:bg-gray-50 transition-colors whitespace-nowrap"
+                    >
+                      {category.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </li>
         )
       }
@@ -48,7 +70,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
         hasEducation && (
           <li>
             <a
-              href="#education"
+              href="/#education"
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
               Education
