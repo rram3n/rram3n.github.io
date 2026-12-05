@@ -18,6 +18,11 @@ const projects = siteConfig.projects
 
 <Layout title={`${category.title} - ${siteConfig.name}`}>
   <div class="pt-12">
-    <Projects title={category.title} projects={projects} id={category.slug} />
+    <Projects
+      title={category.title}
+      projects={projects}
+      id={category.slug}
+      grouped={projects.some((p: any) => p.school)}
+    />
   </div>
 </Layout>
