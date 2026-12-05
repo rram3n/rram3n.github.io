@@ -11,7 +11,9 @@ export function getStaticPaths() {
 }
 
 const { category } = Astro.props;
-const projects = siteConfig.projects.filter((p) => p.category === category.slug);
+const projects = siteConfig.projects
+  .filter((p) => p.category === category.slug)
+  .sort((a, b) => ((b as any).date ?? "").localeCompare((a as any).date ?? ""));
 ---
 
 <Layout title={`${category.title} - ${siteConfig.name}`}>
