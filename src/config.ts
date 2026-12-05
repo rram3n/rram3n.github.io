@@ -86,6 +86,15 @@ export const siteConfig = {
       skills: ["MATLAB", "Control Systems", "Dynamixel", "Image Processing"],
     },
     {
+      name: "Underwater Soft Robotic Manipulator Under Gust Disturbances",
+      category: "coursework",
+      featured: true,
+      description:
+        "Planar discrete elastic rod model of a silicone/TPU soft arm mounted on a submarine, solved with implicit Euler and Newton-Raphson. A PID controller on the base keeps the tip on target under resistive-force and quadratic drag plus Gaussian gust disturbances. Studied gust direction and amplitude (0 to 10 m/s); steady-state tip error stayed within 0.016 m.",
+      link: "https://github.com/rram3n/MAE-263F-Mechanics-of-Flexible-Structures-Soft-Robots",
+      skills: ["Python", "Discrete Elastic Rods", "Soft Robotics", "PID Control", "Hydrodynamics"],
+    },
+    {
       name: "Monocular 6D Pose Estimation for Robotic Grasping",
       category: "coursework",
       featured: true,
